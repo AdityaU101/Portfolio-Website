@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react'
 import Lenis from 'lenis'
 import { MotionConfig, motion, useScroll, useSpring } from 'motion/react'
 import { useEffect } from 'react'
@@ -47,6 +48,7 @@ export default function App() {
         <Experience />
       </main>
       <Contact />
+      <Analytics />
     </MotionConfig>
   )
 }
